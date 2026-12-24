@@ -1,5 +1,5 @@
 context:
-  version: "4.4.1"
+  version: "4.5.0"
 
 package:
   name: meltano
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/meltano/meltano-${{ version }}.tar.gz
-  sha256: f6ea53b148b01aa94a47aea39134033f3757871042596dbf9ca59a71cd4cd45d
+  sha256: 4dfc3a495f03d3fe3e6797d64cbd824ebbe8197f4a8ff25c9ccae208e689a6e1
 
 build:
   noarch: python
